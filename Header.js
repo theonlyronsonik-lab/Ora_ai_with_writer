@@ -1,0 +1,2 @@
+import Link from 'next/link'
+export default function Header(){ return (<header className='header'><div className='container header-inner'><div className='brand'><img src='/logo.svg' alt='Ora-AI' style={{width:44,height:44}}/></div><nav className='nav'><Link href='/'><a>Home</a></Link><Link href='/writing'><a style={{marginLeft:12}}>Writing</a></Link><Link href='/features'><a style={{marginLeft:12}}>Features</a></Link></nav></div></header>)}
